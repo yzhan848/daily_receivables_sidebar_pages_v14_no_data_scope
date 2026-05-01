@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>每日帳款核算系統｜登入</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="styles.css" rel="stylesheet">
+</head>
+<body data-page="login" class="auth-page">
+  <main class="auth-shell">
+    <section class="section-panel login-hero">
+      <span class="eyebrow"><i class="bi bi-person-lock"></i> Login First</span>
+      <h1>每日帳款核算系統</h1>
+      <p>一進頁面需先登入。會員登入後只能查看自己的帳款與繳款紀錄；管理層登入後可查看全部客戶、每日核算、明日帳款與登入稽核，並由左側選單切換分頁。</p>
+    </section>
+    <section class="login-grid">
+      <article class="section-panel login-panel">
+        <span class="chip soft"><i class="bi bi-person-badge"></i> 會員系統登入</span>
+        <h2>會員登入</h2>
+        <label for="memberAccount">帳號</label>
+        <input class="form-control" id="memberAccount" type="text" value="member.eo001">
+        <label for="memberPassword">密碼</label>
+        <input class="form-control" id="memberPassword" type="password" value="demo123">
+        <small>會員只能看到自己的客戶編號、帳款、到期提醒與歷史繳款。</small>
+        <button class="btn btn-dark rounded-pill login-demo" data-role="會員"><i class="bi bi-box-arrow-in-right"></i> 會員登入</button>
+      </article>
+      <article class="section-panel login-panel manager">
+        <span class="chip"><i class="bi bi-person-gear"></i> 管理層系統登入</span>
+        <h2>管理層登入</h2>
+        <label for="managerAccount">帳號</label>
+        <input class="form-control" id="managerAccount" type="text" value="manager.alice">
+        <label for="managerPassword">密碼</label>
+        <input class="form-control" id="managerPassword" type="password" value="demo123">
+        <small>管理層可查看自己與全部人員資料，並可查詢登入稽核。</small>
+        <button class="btn btn-success rounded-pill login-demo" data-role="管理層"><i class="bi bi-shield-check"></i> 管理層登入</button>
+      </article>
+    </section>
+  </main>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

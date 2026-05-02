@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>每日帳款核算系統｜進入系統</title>
+  <script>
+    (function () {
+      try {
+        if (!sessionStorage.getItem('eoAuthUser') && !localStorage.getItem('eoAuthUser')) {
+          location.replace('login.html?next=' + encodeURIComponent('daily.html'));
+        } else {
+          location.replace('daily.html');
+        }
+      } catch (e) { location.replace('login.html'); }
+    })();
+  </script>
+</head>
+<body></body>
+</html>
